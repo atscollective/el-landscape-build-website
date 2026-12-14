@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="en-GB" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Request a Quote | EL Landscape Build</title>
+<meta name="description" content="Request a free estimate from EL Landscape Build for your patio, driveway, decking, fencing, garden room or garden makeover.">
+<meta property="og:title" content="Request a Quote | EL Landscape Build">
+<meta property="og:description" content="Request a free estimate from EL Landscape Build for your patio, driveway, decking, fencing, garden room or garden makeover.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="assets/img/garden-14.webp">
+<meta name="theme-color" content="#0f1311">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-label="EL Landscape Build, home"><span class="br">[</span><b>EL</b><span class="br">]</span> Landscape Build</a>
+    <button class="menu-btn" aria-expanded="false" aria-controls="site-nav"><span class="bars" aria-hidden="true"></span>Menu</button>
+    <nav class="nav" id="site-nav" aria-label="Main">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="services.html">Services</a>
+      <a href="our-work.html">Our Work</a>
+      <a href="reviews.html">Reviews</a>
+      <a href="areas.html">Areas We Cover</a>
+      <a class="nav-cta" href="contact.html" aria-current="page">Request a Quote</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+
+<section class="page-head">
+  <div class="wrap">
+    <div class="idx reveal"><span class="num">(07) Request a quote</span><span class="num">Free estimates</span></div>
+    <h1 class="h1 reveal">Tell us about your garden.</h1>
+    <div class="under">
+      <p class="lede reveal">Send a few details and some photos if you have them. We offer free estimates for domestic and commercial work.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section on-stone">
+  <div class="wrap contact-grid">
+    <div>
+      <p class="eyebrow reveal" style="margin-bottom:18px">Contact details</p>
+      <h2 class="h3 reveal" style="margin-bottom:28px">EL Landscape Build</h2>
+      <dl class="contact-facts reveal" id="call">
+        <!-- OWNER: replace each amber placeholder with confirmed details -->
+        <div><dt>Phone</dt><dd><span class="ph">Phone number to confirm</span></dd></div>
+        <div><dt>Email</dt><dd><span class="ph">Email address to confirm</span></dd></div>
+        <div><dt>Based in</dt><dd>Watford, Hertfordshire</dd></div>
+        <div><dt>Owner</dt><dd>Mr Erkin Lleshi <span class="ph">confirm</span></dd></div>
+        <div><dt>Opening hours</dt><dd><span class="ph">Hours to confirm</span></dd></div>
+        <div><dt>Estimates</dt><dd>Free, for domestic and commercial work</dd></div>
+        <div><dt>Areas</dt><dd>St Albans, Radlett, Bushey Heath, Rickmansworth, Northwood, Hampstead, Highgate, Pinner, Stanmore, Mill Hill, Totteridge, Hadley Wood and surrounding areas. <a href="areas.html">See the map</a></dd></div>
+      </dl>
+      <div class="reveal" style="margin-top:36px">
+        <p class="eyebrow" style="margin-bottom:14px">Prefer Checkatrade?</p>
+        <p style="color:var(--stone-ink);margin-bottom:16px">You can also contact us or request a quote through our Checkatrade profile, where you can read all 32 reviews.</p>
+        <a class="btn btn-ghost" href="https://www.checkatrade.com/trades/ellandscapebuild" target="_blank" rel="noopener">Open Checkatrade profile <svg class="arr" viewBox="0 0 14 14" aria-hidden="true"><path d="M3 11L11 3M5 3h6v6" fill="none" stroke="currentColor" stroke-width="1.3"/></svg></a>
+      </div>
+      <figure class="frame reveal" style="margin-top:40px;aspect-ratio:4/3"><img src="assets/img/garden-09.webp" alt="Paved patio leading to a lawn and planted border" loading="lazy" width="1400" height="1050"></figure>
+    </div>
+
+    <!-- Netlify Forms: submissions appear in the Netlify dashboard under Forms > "quote".
+         Turn on form detection and email notifications there (see OWNER-CHECKLIST.md). -->
+    <form class="form reveal" id="quote-form" name="quote" action="/thank-you.html" method="POST" enctype="multipart/form-data" data-netlify="true" netlify-honeypot="company_website">
+      <input type="hidden" name="form-name" value="quote">
+      <input type="hidden" name="type_of_work" value="">
+      <p hidden><label>Leave this empty: <input name="company_website" tabindex="-1" autocomplete="off"></label></p>
+      <h2 class="h3" style="margin-bottom:6px">Request a quote</h2>
+      <p style="color:var(--stone-muted);font-size:15px;margin-bottom:26px">Fields marked * are required.</p>
+
+      <div class="grid2">
+        <div class="field">
+          <label for="f-name">Your name *</label>
+          <input id="f-name" name="name" type="text" autocomplete="name" required>
+        </div>
+        <div class="field">
+          <label for="f-phone">Phone number *</label>
+          <input id="f-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" required>
+        </div>
+      </div>
+      <div class="field">
+        <label for="f-email">Email address *</label>
+        <input id="f-email" name="email" type="email" autocomplete="email" required>
+      </div>
+      <div class="field">
+        <label for="f-loc">Project location * <span class="hint">Town and postcode</span></label>
+        <input id="f-loc" name="location" type="text" autocomplete="postal-code" placeholder="e.g. Radlett, WD7" required>
+      </div>
+
+      <fieldset class="field" style="border:0;padding:0;margin:0 0 18px">
+        <legend class="lbl" style="margin-bottom:10px;padding:0">Type of work * <span class="hint">Choose all that apply</span></legend>
+        <div class="chips">
+          <label><input type="checkbox" name="work_option" value="Hard landscaping"><span>Hard landscaping</span></label>
+          <label><input type="checkbox" name="work_option" value="Patio / paving"><span>Patio / paving</span></label>
+          <label><input type="checkbox" name="work_option" value="Driveway"><span>Driveway</span></label>
+          <label><input type="checkbox" name="work_option" value="Decking"><span>Decking</span></label>
+          <label><input type="checkbox" name="work_option" value="Fencing"><span>Fencing</span></label>
+          <label><input type="checkbox" name="work_option" value="Pergola / garden structure"><span>Pergola / structure</span></label>
+          <label><input type="checkbox" name="work_option" value="Garden room"><span>Garden room</span></label>
+          <label><input type="checkbox" name="work_option" value="Turf / artificial grass"><span>Turf / artificial grass</span></label>
+          <label><input type="checkbox" name="work_option" value="Garden design"><span>Garden design</span></label>
+          <label><input type="checkbox" name="work_option" value="Raised beds / brickwork"><span>Raised beds / brickwork</span></label>
+          <label><input type="checkbox" name="work_option" value="Grounds maintenance"><span>Grounds maintenance</span></label>
+          <label><input type="checkbox" name="work_option" value="Something else"><span>Something else</span></label>
+        </div>
+      </fieldset>
+
+      <div class="field">
+        <label for="f-desc">Tell us about the project * <span class="hint">Rough size, what’s there now, what you’d like</span></label>
+        <textarea id="f-desc" name="description" required></textarea>
+      </div>
+
+      <div class="field">
+        <span class="lbl">Photos of the area <span class="hint">Optional, up to 3 photos</span></span>
+        <label class="drop">
+          <input type="file" id="photo-picker" accept="image/*" multiple>
+          <span class="drop-txt" data-default="Tap to add photos of your garden">Tap to add photos of your garden</span>
+        </label>
+        <!-- Photos are resized in the browser and sent in these fields -->
+        <div hidden>
+          <input type="file" name="photo1" accept="image/*">
+          <input type="file" name="photo2" accept="image/*">
+          <input type="file" name="photo3" accept="image/*">
+        </div>
+      </div>
+
+      <button class="btn btn-primary" type="submit">Send my enquiry <svg class="arr" viewBox="0 0 14 14" aria-hidden="true"><path d="M3 11L11 3M5 3h6v6" fill="none" stroke="currentColor" stroke-width="1.3"/></svg></button>
+      <p class="form-msg" role="status" aria-live="polite"></p>
+      <p class="consent">We’ll only use your details to respond to this enquiry. <span class="ph">Link to privacy policy</span></p>
+    </form>
+  </div>
+</section>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-top">
+      <div>
+        <h4>EL Landscape Build</h4>
+        <p class="muted" style="max-width:34ch">Hard landscaping and garden makeovers across Hertfordshire and North London. Based in Watford, Hertfordshire.</p>
+        <p style="margin:0">
+          <!-- OWNER: replace with the business phone number and email -->
+          <span class="ph">Phone number to confirm</span><br>
+          <span class="ph" style="margin-top:6px">Email address to confirm</span>
+        </p>
+      </div>
+      <div>
+        <h4>Pages</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="our-work.html">Our Work</a></li>
+          <li><a href="reviews.html">Reviews</a></li>
+          <li><a href="areas.html">Areas We Cover</a></li>
+          <li><a href="contact.html">Request a Quote</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Reviews</h4>
+        <p class="muted">Rated 10/10 from 32 reviews on Checkatrade. The reviews and ratings shown on this site come from Checkatrade.</p>
+        <a class="link-line" href="https://www.checkatrade.com/trades/ellandscapebuild" target="_blank" rel="noopener">View our Checkatrade profile <svg class="arr" viewBox="0 0 14 14" aria-hidden="true"><path d="M3 11L11 3M5 3h6v6" fill="none" stroke="currentColor" stroke-width="1.3"/></svg></a>
+      </div>
+    </div>
+    <p class="wordmark" aria-hidden="true"><span class="br">[</span>EL<span class="br">]</span> Landscape Build</p>
+    <div class="foot-bottom">
+      <span>&copy; <span data-year>2026</span> EL Landscape Build. All rights reserved.</span>
+      <span><a href="#" class="ph" style="color:inherit">Privacy policy to add</a></span>
+    </div>
+  </div>
+</footer>
+<script src="assets/js/main.js"></script>
+</body>
+</html>
